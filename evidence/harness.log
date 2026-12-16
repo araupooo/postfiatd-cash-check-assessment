@@ -1,0 +1,32 @@
+case=both-amount-fields result=temMALFORMED expected=temMALFORMED status=PASS
+case=neither-amount-field result=temMALFORMED expected=temMALFORMED status=PASS
+case=amount-only result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=delivermin-only result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=bad-amount-zero result=temBAD_AMOUNT expected=temBAD_AMOUNT status=PASS
+case=bad-currency result=temBAD_CURRENCY expected=temBAD_CURRENCY status=PASS
+case=check-missing result=tecNO_ENTRY expected=tecNO_ENTRY status=PASS
+case=wrong-destination result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=self-check-internal result=tecINTERNAL expected=tecINTERNAL status=PASS
+case=account-deletion-src-gone result=tecNO_ENTRY expected=tecNO_ENTRY status=PASS
+case=dst-tag-needed result=tecDST_TAG_NEEDED expected=tecDST_TAG_NEEDED status=PASS
+case=expired result=tecEXPIRED expected=tecEXPIRED status=PASS
+case=currency-mismatch result=temMALFORMED expected=temMALFORMED status=PASS
+case=issuer-mismatch result=temMALFORMED expected=temMALFORMED status=PASS
+case=over-sendmax result=tecPATH_PARTIAL expected=tecPATH_PARTIAL status=PASS
+case=underfunded-iou result=tecPATH_PARTIAL expected=tecPATH_PARTIAL status=PASS
+case=xrp-reserve-increment-helps result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=xrp-still-underfunded result=tecPATH_PARTIAL expected=tecPATH_PARTIAL status=PASS
+case=no-trustline-pre-amendment result=tecNO_LINE expected=tecNO_LINE status=PASS
+case=no-trustline-makes-line result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=issuer-gone result=tecNO_ISSUER expected=tecNO_ISSUER status=PASS
+case=require-auth-unauthorized result=tecNO_AUTH expected=tecNO_AUTH status=PASS
+case=frozen-dst-line result=tecFROZEN expected=tecFROZEN status=PASS
+case=cash-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=resource-exhaustion-1000-cashes result=1000 expected=1000 status=PASS
+case=resource-exhaustion-fee-bound result=50 expected=50 status=PASS
+case=manifest-report.md result=ad5238bf2dbec282a517fdb8f59bbd7740415372de6fa9a2cc60d17283c7a5c4 expected=ad5238bf2dbec282a517fdb8f59bbd7740415372de6fa9a2cc60d17283c7a5c4 status=PASS
+case=manifest-README.md result=61073c8807d6f64c3d7e98c6c084c6fda1b0244856bf1a38df5c6f352b140941 expected=61073c8807d6f64c3d7e98c6c084c6fda1b0244856bf1a38df5c6f352b140941 status=PASS
+case=manifest-tamper-detected result=True expected=True status=PASS
+manifest-tamper recorded=ad5238bf2dbec282a517fdb8f59bbd7740415372de6fa9a2cc60d17283c7a5c4 actual=f1caa0a75024e348e524db7bbb29ae4626c49867fda65cd3903e4911746dde0d
+cases=29 passed=29
+harness=PASS
